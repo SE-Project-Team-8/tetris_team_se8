@@ -57,7 +57,7 @@ public class MainMenuScreen extends JPanel implements Screen {
     Objects.requireNonNull(startNormal, "startNormal");
     Objects.requireNonNull(startItemMode, "startItemMode");
     menuItems = List.of(
-        new MenuItem("게임 시작", startNormal),
+        new MenuItem("일반 모드", startNormal),
         new MenuItem("아이템 모드", startItemMode),
         new MenuItem("대전 모드", openVersus != null ? openVersus : () -> showComingSoon("대전 모드")),
         new MenuItem("P2P 대전", openP2p != null ? openP2p : () -> showComingSoon("P2P 대전")),
